@@ -1,0 +1,22 @@
+{
+    "files.associations": {
+        "esp_err.h": "c",
+        "hm1055.h": "c",
+        "xclk.h": "c",
+        "hm0360_settings.h": "c",
+        "hm0360_regs.h": "c",
+        "freertos.h": "c",
+        "esp32-hal-log.h": "c",
+        "gpio_ll.h": "c",
+        "i2s_struct.h": "c",
+        "img_converters.h": "c",
+        "esp_camera.h": "c",
+        "tjpg_decoder.h": "c",
+        "tjpeg_decoder.h": "c",
+        "tjpgd.h": "c",
+        "crc32.h": "c",
+        "ovcam.h": "c",
+        "task.h": "c",
+        "param_conf.h": "c"
+    }
+}
